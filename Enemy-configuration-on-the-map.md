@@ -14,7 +14,7 @@ Create another comment and write **Behavior X**, where X is the enemy's behavior
 
 Create another comment and write **Sight X**, where X is the range (in tiles) of the enemy's sight. Example:
 
-https://i.imgur.com/HXgZlZq.png
+![](https://i.imgur.com/HXgZlZq.png)
 
 Create another comment and write **HateGroup [X, Z]**, where X is the enemy's hate group and Z is his rival hate group. Example:
 
